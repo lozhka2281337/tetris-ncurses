@@ -19,3 +19,5 @@ make
 | `a` / `d` | Move shape |
 | `q` / `e`| Turn shape |
 | `esc` | Exit game |
+
+<img width="863" height="1020" alt="Screenshot from 2026-12-13 14-53-30" src="https://github.com/user-attachments/assets/c1887cc5-f86b-4b84-8ddc-582a65f4aff0" />
