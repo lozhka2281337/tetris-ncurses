@@ -625,6 +625,7 @@ void update_best_score(int cur_score) {
 		}
 
 		if (cur_score > best_score) {
+			rewind(f);
 			fwrite(&cur_score, sizeof(cur_score), 1, f);
 		}
 	} else {
